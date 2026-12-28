@@ -1,0 +1,181 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brainy Tax//UAE tax deadlines 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UAE tax deadlines 2027
+BEGIN:VEVENT
+UID:e-invoicing-large-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:UAE: e-invoicing starts for larger businesses
+DESCRIPTION:Who: in-scope businesses with revenue of AED 50 million or more
+ . Businesses that sell only to consumers (B2C) are outside mandatory imple
+ mentation under Ministerial Decision No. 244 of 2025\, Article 5(2)\, unti
+ l a further decision\, though the FTA e-invoicing FAQ states that a B2C-on
+ ly seller receiving B2B supplies must still onboard and appoint an ASP.\nW
+ hat: e-invoicing becomes mandatory. The deadline to appoint an Accredited 
+ Service Provider (ASP) was 30 October 2026.\nSource: Ministerial Decision 
+ No. 66 of 2026\, Article One and Ministerial Decision No. 244 of 2025\, Ar
+ ticle 5(2) (MoF PDFs)\; FTA e-invoicing FAQ.\nhttps://mof.gov.ae/wp-conten
+ t/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-P
+ rovisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implemen
+ tation-of-the-Electronic-Invoicing-System-En-20260514.pdf\nhttps://mof.gov
+ .ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-the
+ -Implementation-of-the-Electronic-Invoicing-System.pdf\nhttps://tax.gov.ae
+ /en/content/uae.einvoicing.aspx\n\nGeneral dates\, not legal or tax advice
+ . Yours can differ: check EmaraTax. Last checked 2026-12-28.\nhttps://tax.
+ brainy.ae/uae-tax-deadlines-2027/#e-invoicing-large
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-large
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cash-input-vat-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:UAE: cash payment limits for recovering input VAT
+DESCRIPTION:Who: VAT-registered businesses that pay suppliers in cash.\nWha
+ t: for supplies dated on or after 1 January 2027\, cash thresholds limit i
+ nput VAT recovery: AED 100\,000 for each supply and AED 1\,000\,000 for al
+ l such supplies during 12 consecutive months.\nSource: Ministerial Decisio
+ n No. 256 of 2026\, Articles 2 to 5 (MoF PDF).\nhttps://mof.gov.ae/wp-cont
+ ent/uploads/2026/12/Ministerial-Decision-No.-256-of-2026-On-the-Financial-
+ Threshold-and-Controls-Relating-to-Disallowance-of-Input-Tax-Recovery-Wher
+ e-the-Consideration-is-Paid-or-Intended-to-be-Paid-in-Cash-en.pdf\n\nGener
+ al dates\, not legal or tax advice. Yours can differ: check EmaraTax. Last
+  checked 2026-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#cash-i
+ nput-vat
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#cash-input-vat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tax-group-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:UAE: Tax Group exclusion from e-invoicing begins
+DESCRIPTION:Who: members of the same Tax Group.\nWhat: transactions between
+  those members are excluded from e-invoicing for 24 months from 1 January 
+ 2027.\nNote: Ministerial Decision No. 269 of 2026 takes effect on the date
+  of its publication in the Official Gazette\, which the PDF does not state
+ .\nSource: Ministerial Decision No. 269 of 2026\, Articles 2 and 4 (MoF PD
+ F).\nhttps://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No
+ .-269-of-2026-amending-MD-No.-243-of-2025-En.pdf\n\nGeneral dates\, not le
+ gal or tax advice. Yours can differ: check EmaraTax. Last checked 2026-12-
+ 28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#tax-group
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#tax-group
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-return-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:UAE: VAT return for October to December 2026
+DESCRIPTION:Who: VAT-registered businesses whose tax period\, as assigned b
+ y the Federal Tax Authority (FTA)\, is the quarter from October to Decembe
+ r 2026.\nWhat: file the VAT return and pay the VAT due. The deadline is 28
+  days after the end of the tax period.\nLater returns: the same 28-day rul
+ e applies to each tax period. These are statutory due dates: check EmaraTa
+ x for the dates assigned to you.\nSource: Cabinet Decision No. 52 of 2017 
+ and its amendments\, Articles 62 and 64 (FTA PDF).\nhttps://tax.gov.ae//Da
+ tafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-20
+ 26.pdf\n\nGeneral dates\, not legal or tax advice. Yours can differ: check
+  EmaraTax. Last checked 2026-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlin
+ es-2027/#vat-return
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#vat-return
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:appoint-asp-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:UAE: last day to appoint an ASP
+DESCRIPTION:Who: in-scope businesses with revenue below AED 50 million\, an
+ d in-scope government entities.\nWhat: appoint an Accredited Service Provi
+ der for e-invoicing.\nSource: Ministerial Decision No. 244 of 2025\, Artic
+ le 5(1)(b) and (c) (MoF PDF).\nhttps://mof.gov.ae/wp-content/uploads/2025/
+ 09/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Elect
+ ronic-Invoicing-System.pdf\n\nGeneral dates\, not legal or tax advice. You
+ rs can differ: check EmaraTax. Last checked 2026-12-28.\nhttps://tax.brain
+ y.ae/uae-tax-deadlines-2027/#appoint-asp
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#appoint-asp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:import-agent-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:UAE: last customs clearance day for the low-value import exclusion
+DESCRIPTION:Who: businesses that import goods with a customs value of up to
+  AED 1\,000 through a VAT-registered import agent.\nWhat: goods cleared th
+ rough customs after this date no longer fall under this e-invoicing exclus
+ ion.\nNote: Ministerial Decision No. 269 of 2026 takes effect on the date 
+ of its publication in the Official Gazette\, which the PDF does not state.
+ \nSource: Ministerial Decision No. 269 of 2026\, Articles 2 and 4 (MoF PDF
+ ).\nhttps://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.
+ -269-of-2026-amending-MD-No.-243-of-2025-En.pdf\n\nGeneral dates\, not leg
+ al or tax advice. Yours can differ: check EmaraTax. Last checked 2026-12-2
+ 8.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#import-agent
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#import-agent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-invoicing-small-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:UAE: e-invoicing starts for businesses below AED 50 million
+DESCRIPTION:Who: in-scope businesses with revenue below AED 50 million. Bus
+ inesses that sell only to consumers (B2C) are outside mandatory implementa
+ tion under Ministerial Decision No. 244 of 2025\, Article 5(2)\, until a f
+ urther decision\, though the FTA e-invoicing FAQ states that a B2C-only se
+ ller receiving B2B supplies must still onboard and appoint an ASP.\nWhat: 
+ e-invoicing becomes mandatory.\nSource: Ministerial Decision No. 244 of 20
+ 25\, Article 5(1)(b) and 5(2) (MoF PDF)\; FTA e-invoicing FAQ.\nhttps://mo
+ f.gov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-o
+ n-the-Implementation-of-the-Electronic-Invoicing-System.pdf\nhttps://tax.g
+ ov.ae/en/content/uae.einvoicing.aspx\n\nGeneral dates\, not legal or tax a
+ dvice. Yours can differ: check EmaraTax. Last checked 2026-12-28.\nhttps:/
+ /tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-small
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-small
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:corporate-tax-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:UAE: Corporate Tax return and payment for 2026
+DESCRIPTION:Who: taxable persons whose Tax Period ended on 31 December 2026
+ .\nWhat: file the Corporate Tax return and pay the tax due\, within 9 mont
+ hs after the end of the Tax Period.\nSource: Federal Decree-Law No. 47 of 
+ 2022\, Articles 48 and 53(1) (MoF PDF).\nhttps://mof.gov.ae/wp-content/upl
+ oads/2022/12/Federal-Decree-Law-No.-47-of-2022-EN.pdf\n\nGeneral dates\, n
+ ot legal or tax advice. Yours can differ: check EmaraTax. Last checked 202
+ 6-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#corporate-tax
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#corporate-tax
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-invoicing-government-2027@tax.brainy.ae
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:UAE: e-invoicing starts for government entities
+DESCRIPTION:Who: in-scope government entities.\nWhat: e-invoicing becomes m
+ andatory. The deadline to appoint an ASP is 31 March 2027.\nSource: Minist
+ erial Decision No. 244 of 2025\, Article 5(1)(c) (MoF PDF).\nhttps://mof.g
+ ov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-t
+ he-Implementation-of-the-Electronic-Invoicing-System.pdf\n\nGeneral dates\
+ , not legal or tax advice. Yours can differ: check EmaraTax. Last checked 
+ 2026-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-gov
+ ernment
+URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-government
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
