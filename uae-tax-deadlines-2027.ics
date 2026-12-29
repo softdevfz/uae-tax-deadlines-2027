@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:UAE tax deadlines 2027
 BEGIN:VEVENT
 UID:e-invoicing-large-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UAE: e-invoicing starts for larger businesses
@@ -25,14 +25,14 @@ DESCRIPTION:Who: in-scope businesses with revenue of AED 50 million or more
  .ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-the
  -Implementation-of-the-Electronic-Invoicing-System.pdf\nhttps://tax.gov.ae
  /en/content/uae.einvoicing.aspx\n\nGeneral dates\, not legal or tax advice
- . Yours can differ: check EmaraTax. Last checked 2026-12-28.\nhttps://tax.
+ . Yours can differ: check EmaraTax. Last checked 2026-12-29.\nhttps://tax.
  brainy.ae/uae-tax-deadlines-2027/#e-invoicing-large
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-large
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cash-input-vat-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UAE: cash payment limits for recovering input VAT
@@ -45,14 +45,14 @@ DESCRIPTION:Who: VAT-registered businesses that pay suppliers in cash.\nWha
  Threshold-and-Controls-Relating-to-Disallowance-of-Input-Tax-Recovery-Wher
  e-the-Consideration-is-Paid-or-Intended-to-be-Paid-in-Cash-en.pdf\n\nGener
  al dates\, not legal or tax advice. Yours can differ: check EmaraTax. Last
-  checked 2026-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#cash-i
+  checked 2026-12-29.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#cash-i
  nput-vat
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#cash-input-vat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tax-group-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:UAE: Tax Group exclusion from e-invoicing begins
@@ -64,13 +64,13 @@ DESCRIPTION:Who: members of the same Tax Group.\nWhat: transactions between
  F).\nhttps://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No
  .-269-of-2026-amending-MD-No.-243-of-2025-En.pdf\n\nGeneral dates\, not le
  gal or tax advice. Yours can differ: check EmaraTax. Last checked 2026-12-
- 28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#tax-group
+ 29.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#tax-group
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#tax-group
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vat-return-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:UAE: VAT return for October to December 2026
@@ -83,14 +83,14 @@ DESCRIPTION:Who: VAT-registered businesses whose tax period\, as assigned b
  and its amendments\, Articles 62 and 64 (FTA PDF).\nhttps://tax.gov.ae//Da
  tafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-20
  26.pdf\n\nGeneral dates\, not legal or tax advice. Yours can differ: check
-  EmaraTax. Last checked 2026-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlin
+  EmaraTax. Last checked 2026-12-29.\nhttps://tax.brainy.ae/uae-tax-deadlin
  es-2027/#vat-return
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#vat-return
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:appoint-asp-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:UAE: last day to appoint an ASP
@@ -100,14 +100,14 @@ DESCRIPTION:Who: in-scope businesses with revenue below AED 50 million\, an
  le 5(1)(b) and (c) (MoF PDF).\nhttps://mof.gov.ae/wp-content/uploads/2025/
  09/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Elect
  ronic-Invoicing-System.pdf\n\nGeneral dates\, not legal or tax advice. You
- rs can differ: check EmaraTax. Last checked 2026-12-28.\nhttps://tax.brain
+ rs can differ: check EmaraTax. Last checked 2026-12-29.\nhttps://tax.brain
  y.ae/uae-tax-deadlines-2027/#appoint-asp
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#appoint-asp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:import-agent-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:UAE: last customs clearance day for the low-value import exclusion
@@ -120,13 +120,13 @@ DESCRIPTION:Who: businesses that import goods with a customs value of up to
  ).\nhttps://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.
  -269-of-2026-amending-MD-No.-243-of-2025-En.pdf\n\nGeneral dates\, not leg
  al or tax advice. Yours can differ: check EmaraTax. Last checked 2026-12-2
- 8.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#import-agent
+ 9.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#import-agent
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#import-agent
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-invoicing-small-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:UAE: e-invoicing starts for businesses below AED 50 million
@@ -140,14 +140,14 @@ DESCRIPTION:Who: in-scope businesses with revenue below AED 50 million. Bus
  f.gov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-o
  n-the-Implementation-of-the-Electronic-Invoicing-System.pdf\nhttps://tax.g
  ov.ae/en/content/uae.einvoicing.aspx\n\nGeneral dates\, not legal or tax a
- dvice. Yours can differ: check EmaraTax. Last checked 2026-12-28.\nhttps:/
+ dvice. Yours can differ: check EmaraTax. Last checked 2026-12-29.\nhttps:/
  /tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-small
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-small
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:corporate-tax-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:UAE: Corporate Tax return and payment for 2026
@@ -157,13 +157,13 @@ DESCRIPTION:Who: taxable persons whose Tax Period ended on 31 December 2026
  2022\, Articles 48 and 53(1) (MoF PDF).\nhttps://mof.gov.ae/wp-content/upl
  oads/2022/12/Federal-Decree-Law-No.-47-of-2022-EN.pdf\n\nGeneral dates\, n
  ot legal or tax advice. Yours can differ: check EmaraTax. Last checked 202
- 6-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#corporate-tax
+ 6-12-29.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#corporate-tax
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#corporate-tax
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-invoicing-government-2027@tax.brainy.ae
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:UAE: e-invoicing starts for government entities
@@ -173,7 +173,7 @@ DESCRIPTION:Who: in-scope government entities.\nWhat: e-invoicing becomes m
  ov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-t
  he-Implementation-of-the-Electronic-Invoicing-System.pdf\n\nGeneral dates\
  , not legal or tax advice. Yours can differ: check EmaraTax. Last checked 
- 2026-12-28.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-gov
+ 2026-12-29.\nhttps://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-gov
  ernment
 URL:https://tax.brainy.ae/uae-tax-deadlines-2027/#e-invoicing-government
 TRANSP:TRANSPARENT

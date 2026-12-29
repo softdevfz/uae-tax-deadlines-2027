@@ -1,6 +1,6 @@
 # UAE tax deadlines 2027: calendar file for VAT, Corporate Tax and e-invoicing
 
-The main UAE tax dates for 2027 as a calendar file you can import, and as a CSV. Each date says who it applies to and names its official source. Last checked: 2026-12-28.
+The main UAE tax dates for 2027 as a calendar file you can import, and as a CSV. Each date says who it applies to and names its official source. Last checked: 2026-12-29.
 
 - **Calendar file:** [uae-tax-deadlines-2027.ics](uae-tax-deadlines-2027.ics)
 - **Spreadsheet:** [uae-tax-deadlines-2027.csv](uae-tax-deadlines-2027.csv)
@@ -37,6 +37,7 @@ The VAT entry covers the quarter from October to December 2026. The same 28-day 
 ## Work out your own dates
 
 - [Corporate Tax calendar](https://tax.brainy.ae/corporate-tax/)
+- [Corporate Tax for freelancers](https://tax.brainy.ae/freelancer/): the turnover test and the registration deadline for individuals
 - [E-invoicing dates for your business](https://tax.brainy.ae/e-invoicing-deadline/)
 - [Changes to the list of accredited e-invoicing providers](https://github.com/softdevfz/uae-e-invoicing-asp-changes)
 
